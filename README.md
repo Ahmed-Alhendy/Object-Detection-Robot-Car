@@ -113,7 +113,7 @@ The main hardware element confirmed for this project is:
  
 * 🔌 Hardware Wiring & Connections
 
-<img src="wiring-diagram.jpg" width="45%" alt="Robot Car Wiring Diagram">
+<img src="wiring-diagram1515.png" width="65%" alt="Robot Car Wiring Diagram">
 
 </div>
 
