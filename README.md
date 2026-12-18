@@ -1,19 +1,14 @@
 
 <div align="center">
 
-# αLPHA TEAM
-# Object Detection Robot Car
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=OBJECT+DETECTION+ROBOT+CAR;WELCOME+TO+ALPHA+TEAM;COMPUTER+VISION+%7C+ROBOTICS" alt="Animated Project Title" />
 
-### A Computer Vision–Based Autonomous Robot Car
+<br>
 
-**See the target. Recognize its color. Move toward it.**
-
-
----
 
 ## 📌 About The Project
 
-**Object Detection Robot Car** is a computer vision and robotics project developed by **αLPHA TEAM**. The car uses an **ESP32-CAM** to capture visual information from its surroundings and a computer vision system to identify a target based on its color.
+**Object Detection Robot Car** is a computer vision and robotics project . The car uses an **ESP32-CAM** to capture visual information from its surroundings and a computer vision system to identify a target based on its color.
 
 Once the target is recognized, the system determines where it is in the camera frame and uses that information to guide the car toward it.
 
@@ -21,11 +16,6 @@ The project brings together embedded systems, image processing, motor control, a
 
 ## ✨ Key Features
 
-The robot car offers **three operating modes**, each demonstrating a different computer vision or navigation capability:
-
-- **Color Detection Mode:** Recognizes color targets, with support for seven different colors, and moves toward the selected target.
-- **Black Line Following Mode:** Detects and follows a black line to navigate along a marked path.
-- **Shape Recognition Mode:** Identifies shapes in the camera view.
 - **ESP32-CAM Vision:** Captures visual information from the environment.
 - **Computer Vision Processing:** Uses Python and OpenCV for image-processing tasks.
 - **Web Interface:** Includes a website built with JavaScript and C# as part of the project system.
@@ -119,7 +109,6 @@ The main hardware element confirmed for this project is:
 | Robot Car Platform | Provides the physical mobile base |
 | Motor Control System | Controls the car's movement |
 
-*Additional component models and specifications can be documented here when the final hardware list is available.*
 
 ## 💻 Technologies Used
 
