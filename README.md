@@ -109,6 +109,13 @@ The main hardware element confirmed for this project is:
 | Robot Car Platform | Provides the physical mobile base |
 | Motor Control System | Controls the car's movement |
 
+<div align="center">
+ 
+* 🔌 Hardware Wiring & Connections
+
+<img src="wiring-diagram.jpg" width="45%" alt="Robot Car Wiring Diagram">
+
+</div>
 
 ## 💻 Technologies Used
 
