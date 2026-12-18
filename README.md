@@ -8,14 +8,6 @@
 
 **See the target. Recognize its color. Move toward it.**
 
-<br>
-
-![Project](https://img.shields.io/badge/Project-Robotics-14213D?style=for-the-badge)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-OpenCV-1F6FEB?style=for-the-badge)
-![Camera](https://img.shields.io/badge/Camera-ESP32--CAM-0A9396?style=for-the-badge)
-![Team](https://img.shields.io/badge/Team-αLPHA%20TEAM-6C63FF?style=for-the-badge)
-
-</div>
 
 ---
 
